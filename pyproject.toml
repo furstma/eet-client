@@ -38,10 +38,10 @@ Changelog = "https://github.com/furstma/eet-client/blob/main/CHANGELOG.md"
 
 [dependency-groups]
 dev = [
-    "coverage==7.17.3",
+    "coverage==7.17.5",
     "mypy==2.4.1",
     "pytest==9.2.0",
-    "ruff==0.17.5",
+    "ruff==0.17.6",
     "types-lxml==2026.2.16",
 ]
 

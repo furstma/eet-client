@@ -15,9 +15,8 @@ plánování opakovaného zaslání zůstávají na vaší aplikaci.
 
 Version 0.x. The API may still change, and so may the service: it starts on
 1 January 2027. The library is tested against the Playground, the public
-test environment of the tax administration. The production environment has
-not been used yet; the name of the certificate that signs its confirmations
-is taken from the published access document.
+test environment of the tax administration, and has sent real sales to the
+production environment, whose confirmations passed its signature check.
 
 ## Installation
 
